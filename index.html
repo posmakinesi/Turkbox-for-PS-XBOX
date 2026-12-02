@@ -235,6 +235,11 @@ a {
   font-size: 16px;
 }
 
+.btn-mark {
+  flex: none;
+  opacity: 0.9;
+}
+
 /* Hero */
 
 .hero {
@@ -1128,11 +1133,13 @@ kbd {
   }
 
   .hero-actions .btn {
-    width: min(100%, 320px);
+    width: min(100%, 348px);
+    font-size: 14.5px;
+    white-space: nowrap;
   }
 
   .btn-large {
-    width: min(100%, 320px);
+    width: min(100%, 348px);
   }
 }
 
@@ -1201,14 +1208,31 @@ kbd {
         seslendirir. Bilgisayarda ve konsolda, oyunu durdurmadan.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/posmakinesi/Turkbox-for-Windows/releases/latest">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
-            <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <a class="btn btn-primary" href="https://github.com/posmakinesi/Turkbox-for-Windows/releases/latest/download/turkboxsetup.exe">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M3.2 5.9 10.5 4.9v6.9H3.2zm8.4-1.2 9.2-1.3v8.4h-9.2zM3.2 13h7.3v6.9L3.2 18.8zm8.4 0h9.2v8.4l-9.2-1.3z"/>
           </svg>
-          Windows'u indir
+          Windows için indir
         </a>
         <a class="btn btn-ghost" href="https://github.com/posmakinesi/Turkbox-for-PS-XBOX/releases/latest/download/turkbox.apk">
-          Android APK
+          <svg class="btn-mark" viewBox="0 0 64 64" width="20" height="20" aria-hidden="true" focusable="false">
+            <mask id="android-bot-hero">
+              <rect width="64" height="64" fill="#fff"/>
+              <circle cx="26.5" cy="16" r="2.4" fill="#000"/>
+              <circle cx="37.5" cy="16" r="2.4" fill="#000"/>
+            </mask>
+            <g fill="currentColor" mask="url(#android-bot-hero)">
+              <path d="M17 22a15 15 0 0 1 30 0z"/>
+              <path d="M25.5 11.5 21 3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M38.5 11.5 43 3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M17.5 26h29v18a5 5 0 0 1-5 5h-19a5 5 0 0 1-5-5z"/>
+              <rect x="11.8" y="27" width="4" height="18" rx="2"/>
+              <rect x="48.2" y="26.5" width="4" height="18.5" rx="2"/>
+              <rect x="22.5" y="52.5" width="4" height="9" rx="2"/>
+              <rect x="37.5" y="52.5" width="4" height="9" rx="2"/>
+            </g>
+          </svg>
+          Android (PS/XBOX) için indir
         </a>
       </div>
       <p class="hero-meta">Ücretsiz · Hesap gerekmez · Windows 10/11 ve Android 8+</p>
@@ -1279,14 +1303,12 @@ kbd {
           </div>
         </div>
       </div>
-      <figcaption>Aynı uygulama: masaüstünde altyazı katmanı, telefonda okunan satır ve Türkçesi.</figcaption>
     </figure>
   </section>
 
   <section class="section" id="nasil">
     <div class="section-head">
       <h2>Üç adım, sonra hep aynı</h2>
-      <p class="section-lead">İlk kurulumdan sonra her oyunda yalnızca yakalamayı başlatman yeterli.</p>
     </div>
     <ol class="steps">
       <li>
@@ -1307,7 +1329,6 @@ kbd {
   <section class="section" id="ozellikler">
     <div class="section-head">
       <h2>Oyunu durdurmadan çalışır</h2>
-      <p class="section-lead">Okuma, çeviri ve seslendirme arka planda; sen oynamaya devam ediyorsun.</p>
     </div>
     <ul class="features">
       <li>
@@ -1340,7 +1361,6 @@ kbd {
   <section class="section" id="platformlar">
     <div class="section-head">
       <h2>İki platform, aynı uygulama</h2>
-      <p class="section-lead">Masaüstünde ekranı bilgisayar yakalar; konsolda telefon okur, TV gösterir. Çeviri, dublaj ve ayarlar iki sürümde de aynı.</p>
     </div>
     <div class="platforms">
       <article class="platform">
@@ -1355,15 +1375,15 @@ kbd {
           <li>Yazı boyutu, renk ve konum canlı önizlemeli</li>
           <li>API anahtarları Windows DPAPI ile şifreli</li>
         </ul>
-        <a class="text-link" href="https://github.com/posmakinesi/Turkbox-for-Windows/releases/latest">Windows sürümünü indir</a>
+        <a class="text-link" href="https://github.com/posmakinesi/Turkbox-for-Windows/releases/latest/download/turkboxsetup.exe">Windows sürümünü indir</a>
       </article>
 
       <article class="platform">
         <p class="platform-tag">Android 8+ · Android TV, Google TV, Tizen, webOS</p>
         <h3>Konsolda oyna</h3>
         <p>
-          Telefon PS veya Xbox Remote Play görüntüsünü okur, aynı Wi-Fi'daki TV'ye yazar. Android TV
-          ve Google TV için Türkbox TV alıcısı, Samsung için imzalı paket, LG'de tarayıcı sayfası.
+          Telefon PS veya Xbox Remote Play görüntüsünü okur. Android/Google TV, Samsung Smart TV ve
+          WebOS destekler.
         </p>
         <ul class="platform-facts">
           <li>Android TV / Google TV için ayrı Türkbox TV uygulaması</li>
@@ -1380,13 +1400,32 @@ kbd {
     <h2>Kur, oyna, anla.</h2>
     <p>Windows kurulumu iki dakika, APK tek dosya. Hesap açman gerekmez.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary btn-large" href="https://github.com/posmakinesi/Turkbox-for-Windows/releases/latest">
-        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false">
-          <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <a class="btn btn-primary btn-large" href="https://github.com/posmakinesi/Turkbox-for-Windows/releases/latest/download/turkboxsetup.exe">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M3.2 5.9 10.5 4.9v6.9H3.2zm8.4-1.2 9.2-1.3v8.4h-9.2zM3.2 13h7.3v6.9L3.2 18.8zm8.4 0h9.2v8.4l-9.2-1.3z"/>
         </svg>
-        Windows setup
+        Windows için indir
       </a>
-      <a class="btn btn-ghost btn-large" href="https://github.com/posmakinesi/Turkbox-for-PS-XBOX/releases/latest/download/turkbox.apk">Android APK</a>
+      <a class="btn btn-ghost btn-large" href="https://github.com/posmakinesi/Turkbox-for-PS-XBOX/releases/latest/download/turkbox.apk">
+        <svg class="btn-mark" viewBox="0 0 64 64" width="20" height="20" aria-hidden="true" focusable="false">
+          <mask id="android-bot-cta">
+            <rect width="64" height="64" fill="#fff"/>
+            <circle cx="26.5" cy="16" r="2.4" fill="#000"/>
+            <circle cx="37.5" cy="16" r="2.4" fill="#000"/>
+          </mask>
+          <g fill="currentColor" mask="url(#android-bot-cta)">
+            <path d="M17 22a15 15 0 0 1 30 0z"/>
+            <path d="M25.5 11.5 21 3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M38.5 11.5 43 3.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M17.5 26h29v18a5 5 0 0 1-5 5h-19a5 5 0 0 1-5-5z"/>
+            <rect x="11.8" y="27" width="4" height="18" rx="2"/>
+            <rect x="48.2" y="26.5" width="4" height="18.5" rx="2"/>
+            <rect x="22.5" y="52.5" width="4" height="9" rx="2"/>
+            <rect x="37.5" y="52.5" width="4" height="9" rx="2"/>
+          </g>
+        </svg>
+        Android (PS/XBOX) için indir
+      </a>
     </div>
   </section>
 
