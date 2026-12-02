@@ -22,6 +22,9 @@ belirir. Kumanda elinde kalır, telefon cebinde.
 - **Seçili kutucuk çevirisi:** Ekranda yalnızca altyazının göründüğü alanı seçersin; uygulama o
   bandı OCR ile okur ve anlık Türkçe çeviri sunar. Siyah ekran, film şeridi veya oyun dosyası
   gerekmez.
+- **Android TV ve Google TV alıcısı:** Türkbox TV, telefonla aynı Wi-Fi'daki Android TV veya
+  Google TV cihazında çalışır; altyazıyı HDMI görüntüsünün üzerine katman olarak çizer. Samsung
+  Tizen için imzalı paket, LG webOS için tarayıcıda açılan yerel sayfa var.
 - **Telefon kamerasıyla okuma:** PS Remote Play ekran yakalamayı engelliyorsa telefonun arka
   kamerası TV'yi okur. Kareler kaydedilmez, cihazdan çıkmaz.
 - **Çevrimdışı çeviri:** Varsayılan çeviri modeli cihazda çalışır; internet olmadan da altyazı
@@ -37,8 +40,9 @@ belirir. Kumanda elinde kalır, telefon cebinde.
 
 ## Üç adımda çalışır
 
-1. **Telefonu TV'ye bağla.** TV'de alıcıyı aç (Tizen TV'de imzalı alıcı paketi, webOS TV'de
-   tarayıcıda açılan yerel sayfa). Telefon ve TV aynı Wi-Fi ağında olmalı.
+1. **Telefonu TV'ye bağla.** TV'de alıcıyı aç (Android TV / Google TV'de Türkbox TV uygulaması,
+   Samsung Tizen'de imzalı alıcı paketi, LG webOS'ta tarayıcıda açılan yerel sayfa). Telefon ve TV
+   aynı Wi-Fi ağında olmalı; kod yazmadan eşleşir.
 2. **Yakalamayı başlat.** Uygulamada çevrilecek altyazı alanını seç ve okumayı başlat.
 3. **Oynamaya devam et.** Altyazı okundukça Türkçesi TV'de belirir; telefonu kilitlemek için
    bildirimden alanı kilitleyebilirsin.
@@ -77,8 +81,9 @@ Kamerayla altyazı okuma modunu kullan: telefonun arka kamerası TV'yi okur, ekr
 kullanılmaz. Odak, parlama ve kadraj doğruluğu etkiler.
 
 **TV'de görüntü gelmiyor.**
-Telefon ve TV aynı Wi-Fi'da olmalı; misafir ağı cihazları birbirinden ayırabilir. Tizen TV'de imzalı
-alıcı paketi, webOS TV'de yerel sayfa gerekir.
+Telefon ve TV aynı Wi-Fi'da olmalı; misafir ağı cihazları birbirinden ayırabilir. Android TV /
+Google TV'de Türkbox TV uygulaması, Tizen'de imzalı alıcı paketi, webOS'ta yerel sayfa gerekir.
+Android TV "Katman izni" vermezse altyazı yalnız Türkbox TV penceresinde görünür.
 
 **Hangi sürümü indirmeliyim?**
 Releases sekmesindeki en son APK'yı; uygulama kendisi de yeni sürümü denetler.
